@@ -1,0 +1,136 @@
+{
+  "all-regforms": [
+    {
+      "id": "5d54",
+      "personalData": {
+        "fullname": "Alice",
+        "age": "23",
+        "gender": "Female",
+        "dob": "09/03/02",
+        "phone": "07034055845",
+        "email": "alicechalakkal@gmail.com",
+        "address": "Chalakkal House Ponnore Master Pady Near Aryamkavu Temple",
+        "city": "Thrissur",
+        "state": "Kerala",
+        "postalcode": "680552"
+      },
+      "medicalData": {
+        "medicalconditions": "nil",
+        "allergies": "nil",
+        "medications": "nil",
+        "surgeries": "nil"
+      },
+      "emergencyContact": {
+        "name": "Lauy",
+        "relationship": "Husband",
+        "contactnumber": "8281144208"
+      },
+      "insuranceInfo": {
+        "insuranceprovider": "STAR INSURANCE",
+        "policynumber": "23542",
+        "policyholder": "Alice",
+        "expiry": "25/12/2028"
+      },
+      "additionalnotes": "Doctor's notes are official documents from a healthcare professional that verify a patient's medical condition and treatment. They can be used as a doctor's excuse for work or school and typically include patient and doctor information, the date, and details about the condition and recovery timeline."
+    },
+    {
+      "id": "e3a5",
+      "personalData": {
+        "fullname": "Sruthi S ",
+        "age": "26",
+        "gender": "Female",
+        "dob": "27/01/1999",
+        "phone": "07034055845",
+        "email": "sruthy@gmail.com",
+        "address": "palakkad house",
+        "city": "Thrissur",
+        "state": "Kerala",
+        "postalcode": "680552"
+      },
+      "medicalData": {
+        "medicalconditions": "nil",
+        "allergies": "nil",
+        "medications": "nil",
+        "surgeries": "nil"
+      },
+      "emergencyContact": {
+        "name": "Alice",
+        "relationship": "Sister",
+        "contactnumber": "7034055845"
+      },
+      "insuranceInfo": {
+        "insuranceprovider": "STAR INSURANCE",
+        "policynumber": "2546",
+        "policyholder": "Sruthy",
+        "expiry": "25/12/2040"
+      },
+      "additionalnotes": "Doctor's notes are official documents from a healthcare professional that verify a patient's medical condition and treatment. They can be used as a doctor's excuse for work or school and typically include patient and doctor information, the date, and details about the condition and recovery timeline."
+    },
+    {
+      "id": "20af",
+      "personalData": {
+        "fullname": "George Lauy",
+        "age": "10",
+        "gender": "Male",
+        "dob": "04/03/2032",
+        "phone": "07034055845",
+        "email": "alicechalakkal@gmail.com",
+        "address": "Chalakkal House Ponnore Master Pady Near Aryamkavu Temple",
+        "city": "Thrissur",
+        "state": "Kerala",
+        "postalcode": "680552"
+      },
+      "medicalData": {
+        "medicalconditions": "nil",
+        "allergies": "nil",
+        "medications": "nil",
+        "surgeries": "nil"
+      },
+      "emergencyContact": {
+        "name": "Lauy",
+        "relationship": "Father",
+        "contactnumber": "8281144208"
+      },
+      "insuranceInfo": {
+        "insuranceprovider": "STAR INSURANCE",
+        "policynumber": "23542",
+        "policyholder": "Lauy",
+        "expiry": "25/12/2040"
+      },
+      "additionalnotes": "\"Dr. notes\" can refer to either official medical notes from a doctor, which document a patient's condition and are used for official purposes like work or school absences, or it can refer to the notes that doctors write for their own use during patient appointments."
+    },
+    {
+      "id": "1782",
+      "personalData": {
+        "fullname": "Joyce C Varghese",
+        "age": "60",
+        "gender": "Male",
+        "dob": "11/01/1955",
+        "phone": "07034055845",
+        "email": "alicechalakkal@gmail.com",
+        "address": "Chalakkal House Ponnore Master Pady Near Aryamkavu Temple",
+        "city": "Thrissur",
+        "state": "Kerala",
+        "postalcode": "680552"
+      },
+      "medicalData": {
+        "medicalconditions": "nil",
+        "allergies": "nil",
+        "medications": "nil",
+        "surgeries": "nil"
+      },
+      "emergencyContact": {
+        "name": "Celin",
+        "relationship": "Wife",
+        "contactnumber": "9495855845"
+      },
+      "insuranceInfo": {
+        "insuranceprovider": "STAR INSURANCE",
+        "policynumber": "23542",
+        "policyholder": "Joyce",
+        "expiry": "09/03/2030"
+      },
+      "additionalnotes": "\"Dr. notes\" can refer to either official medical notes from a doctor, which document a patient's condition and are used for official purposes like work or school absences, or it can refer to the notes that doctors write for their own use during patient appointments. These notes typically include patient details, diagnosis, treatment plan, and a timeline for recovery, and are becoming increasingly supported by AI tools to help streamline the documentation process.  \n"
+    }
+  ]
+}
